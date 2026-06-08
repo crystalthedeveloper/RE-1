@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confidence Estates | Luxury Real Estate</title>
+  <title>PrestigeRealty | Luxury Real Estate</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -11,53 +11,68 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Confidence Estates home">
-      <span class="brand-mark">CE</span>
-      <span>Confidence Estates</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a href="#listings">Listings</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="PrestigeRealty home">
+        <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 11.5 12 4l9 7.5"></path>
+          <path d="M5.5 10.5V20h13v-9.5"></path>
+          <path d="M9.5 20v-6h5v6"></path>
+        </svg>
+        <span class="brand-name">Prestige<span>Realty</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#listings">Listings</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="phone-link" href="tel:+13105550100">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.6 3.8 9 3.2l2.1 5-1.5 1.1c.9 1.8 2.3 3.2 4.1 4.1l1.1-1.5 5 2.1-.6 2.4c-.3 1.1-1.3 1.8-2.4 1.6C9.2 17 5 12.8 4 5.2c-.2-1.1.5-2.1 1.6-2.4Z"></path>
+          </svg>
+          (310) 555-0100
+        </a>
+        <a class="nav-consult" href="#contact">Book Consultation</a>
+      </div>
+    </div>
   </header>
 
   <main id="top">
-    <section class="hero section-shell" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Private advisory for exceptional property</p>
-        <h1 id="hero-title">Find Your Next Home With Confidence</h1>
-        <p class="hero-text">Discover luxury homes, condos, and investment properties with expert guidance and local market expertise.</p>
+        <p class="eyebrow">Premium Real Estate</p>
+        <h1 id="hero-title">Find Your Next Home <span>With <strong>Confidence</strong></span></h1>
+        <p class="hero-text">Discover luxury homes, investment properties, and exclusive opportunities with expert guidance and local market expertise.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#listings">View Listings</a>
-          <a class="button button-secondary" href="#contact">Book Consultation</a>
+          <a class="button button-primary" href="#listings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m20 20-4.5-4.5"></path>
+              <circle cx="10.5" cy="10.5" r="5.5"></circle>
+            </svg>
+            View Listings
+          </a>
+          <a class="button button-secondary" href="#contact">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 3v3"></path>
+              <path d="M17 3v3"></path>
+              <path d="M4.5 8.5h15"></path>
+              <rect x="4.5" y="5" width="15" height="16" rx="2"></rect>
+            </svg>
+            Book Consultation
+          </a>
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="Modern 3D luxury mansion with pool, landscaping, and warm evening lighting">
-        <img class="hero-mansion-image" src="assets/real-estate-3d.png" alt="Modern 3D luxury mansion at night with glass walls, pool, landscaping, and warm interior lighting">
-        <article class="property-card">
-          <div>
-            <p>Featured Residence</p>
-            <h2>$4.85M</h2>
-          </div>
-          <dl>
-            <div>
-              <dt>Beds</dt>
-              <dd>6</dd>
-            </div>
-            <div>
-              <dt>Baths</dt>
-              <dd>7</dd>
-            </div>
-            <div>
-              <dt>Sq Ft</dt>
-              <dd>8,420</dd>
-            </div>
-          </dl>
-        </article>
-      </div>
+      <img class="hero-mansion-image" src="assets/real-estate-3d.png" alt="Modern 3D luxury mansion at night with glass walls, pool, landscaping, and warm interior lighting">
+      <article class="property-card">
+        <p class="property-badge">Featured Property</p>
+        <h2>$2,890,000</h2>
+        <h3>Modern Waterfront Estate</h3>
+        <p class="property-location">Malibu, California</p>
+        <p class="property-meta">6 Beds &bull; 5 Baths &bull; 7,800 sqft</p>
+        <a class="property-link" href="#listings">View Details <span aria-hidden="true">-&gt;</span></a>
+      </article>
     </section>
 
     <section id="listings" class="section-shell section-block" aria-labelledby="listings-title">
