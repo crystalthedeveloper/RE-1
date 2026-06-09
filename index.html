@@ -81,9 +81,24 @@
         <h2 id="listings-title">Curated properties with rare market positioning.</h2>
       </div>
       <div class="listing-grid">
-        <article class="listing-card">
-          <div class="listing-image estate-one">
+        <article class="listing-card" data-listing="Modern Hillside Estate">
+          <div class="listing-image">
+            <div class="listing-track">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85" alt="Modern Beverly Hills hillside estate with glass walls and pool">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Luxury modern home exterior with warm evening lighting">
+              <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85" alt="Bright luxury living room with floor to ceiling windows">
+            </div>
             <span class="listing-price">$6.2M</span>
+            <button class="photo-button" type="button" aria-label="View photos for Modern Hillside Estate">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 8.5A2.5 2.5 0 0 1 6.5 6H8l1.6-2h4.8L16 6h1.5A2.5 2.5 0 0 1 20 8.5v8A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-8Z"></path>
+                <circle cx="12" cy="12.5" r="3.25"></circle>
+              </svg>
+              View photos
+            </button>
+            <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+            <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo">&rsaquo;</button>
+            <div class="carousel-dots" aria-label="Photo carousel indicators"></div>
           </div>
           <div class="listing-content">
             <p>Beverly Hills, CA</p>
@@ -91,9 +106,24 @@
             <span>5 beds / 6 baths / 7,900 sq ft</span>
           </div>
         </article>
-        <article class="listing-card">
-          <div class="listing-image estate-two">
+        <article class="listing-card" data-listing="Waterfront Glass Villa">
+          <div class="listing-image">
+            <div class="listing-track">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Waterfront luxury villa with pool and palm landscaping">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Luxury home interior with open kitchen and dining area">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85" alt="Contemporary waterfront home terrace with seating">
+            </div>
             <span class="listing-price">$3.9M</span>
+            <button class="photo-button" type="button" aria-label="View photos for Waterfront Glass Villa">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 8.5A2.5 2.5 0 0 1 6.5 6H8l1.6-2h4.8L16 6h1.5A2.5 2.5 0 0 1 20 8.5v8A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-8Z"></path>
+                <circle cx="12" cy="12.5" r="3.25"></circle>
+              </svg>
+              View photos
+            </button>
+            <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+            <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo">&rsaquo;</button>
+            <div class="carousel-dots" aria-label="Photo carousel indicators"></div>
           </div>
           <div class="listing-content">
             <p>Miami Beach, FL</p>
@@ -101,9 +131,24 @@
             <span>4 beds / 5 baths / private dock</span>
           </div>
         </article>
-        <article class="listing-card">
-          <div class="listing-image estate-three">
+        <article class="listing-card" data-listing="Architectural City Retreat">
+          <div class="listing-image">
+            <div class="listing-track">
+              <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=85" alt="Architectural luxury city retreat with stone facade and pool">
+              <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1200&q=85" alt="Premium bedroom suite with dark accents and large windows">
+              <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1200&q=85" alt="Modern luxury bathroom with freestanding tub">
+            </div>
             <span class="listing-price">$2.8M</span>
+            <button class="photo-button" type="button" aria-label="View photos for Architectural City Retreat">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 8.5A2.5 2.5 0 0 1 6.5 6H8l1.6-2h4.8L16 6h1.5A2.5 2.5 0 0 1 20 8.5v8A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-8Z"></path>
+                <circle cx="12" cy="12.5" r="3.25"></circle>
+              </svg>
+              View photos
+            </button>
+            <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+            <button class="carousel-arrow carousel-next" type="button" aria-label="Next photo">&rsaquo;</button>
+            <div class="carousel-dots" aria-label="Photo carousel indicators"></div>
           </div>
           <div class="listing-content">
             <p>Austin, TX</p>
@@ -190,5 +235,163 @@
       </form>
     </section>
   </main>
+
+  <div class="gallery-modal" aria-hidden="true">
+    <div class="gallery-dialog" role="dialog" aria-modal="true" aria-label="Property photo gallery">
+      <button class="gallery-close" type="button" aria-label="Close gallery">&times;</button>
+      <div class="gallery-header">
+        <p class="eyebrow">Property Gallery</p>
+        <h2></h2>
+      </div>
+      <div class="gallery-stage">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous gallery photo">&lsaquo;</button>
+        <img src="" alt="">
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Next gallery photo">&rsaquo;</button>
+      </div>
+      <div class="gallery-thumbs" aria-label="Gallery thumbnails"></div>
+    </div>
+  </div>
+
+  <script>
+    const listingCards = document.querySelectorAll(".listing-card");
+    const modal = document.querySelector(".gallery-modal");
+    const modalTitle = modal.querySelector(".gallery-header h2");
+    const modalImage = modal.querySelector(".gallery-stage img");
+    const modalThumbs = modal.querySelector(".gallery-thumbs");
+    const modalClose = modal.querySelector(".gallery-close");
+    const modalPrev = modal.querySelector(".gallery-prev");
+    const modalNext = modal.querySelector(".gallery-next");
+    let activeGallery = [];
+    let activeGalleryTitle = "";
+    let activeGalleryIndex = 0;
+    let lastFocusedElement = null;
+
+    const updateCard = (card, index) => {
+      const images = card.querySelectorAll(".listing-track img");
+      const track = card.querySelector(".listing-track");
+      const dots = card.querySelectorAll(".carousel-dots button");
+      const nextIndex = (index + images.length) % images.length;
+
+      card.dataset.activeSlide = nextIndex;
+      track.style.transform = `translateX(-${nextIndex * 100}%)`;
+      dots.forEach((dot, dotIndex) => {
+        dot.classList.toggle("is-active", dotIndex === nextIndex);
+        dot.setAttribute("aria-selected", dotIndex === nextIndex);
+      });
+    };
+
+    const setGalleryImage = (index) => {
+      activeGalleryIndex = (index + activeGallery.length) % activeGallery.length;
+      const image = activeGallery[activeGalleryIndex];
+
+      modalImage.src = image.src;
+      modalImage.alt = image.alt;
+      modalTitle.textContent = activeGalleryTitle;
+      modalThumbs.querySelectorAll("button").forEach((thumb, thumbIndex) => {
+        thumb.classList.toggle("is-active", thumbIndex === activeGalleryIndex);
+        thumb.setAttribute("aria-current", thumbIndex === activeGalleryIndex ? "true" : "false");
+      });
+    };
+
+    const openGallery = (card) => {
+      lastFocusedElement = document.activeElement;
+      activeGalleryTitle = card.dataset.listing;
+      activeGallery = Array.from(card.querySelectorAll(".listing-track img")).map((image) => ({
+        src: image.src,
+        alt: image.alt
+      }));
+      activeGalleryIndex = Number(card.dataset.activeSlide || 0);
+
+      modalThumbs.innerHTML = "";
+      activeGallery.forEach((image, index) => {
+        const thumb = document.createElement("button");
+        thumb.type = "button";
+        thumb.setAttribute("aria-label", `Show photo ${index + 1}`);
+        thumb.innerHTML = `<img src="${image.src}" alt="">`;
+        thumb.addEventListener("click", () => setGalleryImage(index));
+        modalThumbs.appendChild(thumb);
+      });
+
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      setGalleryImage(activeGalleryIndex);
+      modalClose.focus();
+    };
+
+    const closeGallery = () => {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      modalImage.removeAttribute("src");
+      if (lastFocusedElement) {
+        lastFocusedElement.focus();
+      }
+    };
+
+    listingCards.forEach((card) => {
+      const images = card.querySelectorAll(".listing-track img");
+      const dots = card.querySelector(".carousel-dots");
+      const prev = card.querySelector(".carousel-prev");
+      const next = card.querySelector(".carousel-next");
+      const photoButton = card.querySelector(".photo-button");
+      let touchStartX = 0;
+
+      images.forEach((_, index) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", `Show photo ${index + 1}`);
+        dot.addEventListener("click", () => updateCard(card, index));
+        dots.appendChild(dot);
+      });
+
+      prev.addEventListener("click", () => updateCard(card, Number(card.dataset.activeSlide || 0) - 1));
+      next.addEventListener("click", () => updateCard(card, Number(card.dataset.activeSlide || 0) + 1));
+      photoButton.addEventListener("click", () => openGallery(card));
+      card.querySelector(".listing-image").addEventListener("touchstart", (event) => {
+        touchStartX = event.touches[0].clientX;
+      }, { passive: true });
+      card.querySelector(".listing-image").addEventListener("touchend", (event) => {
+        const distance = touchStartX - event.changedTouches[0].clientX;
+        if (Math.abs(distance) > 42) {
+          updateCard(card, Number(card.dataset.activeSlide || 0) + (distance > 0 ? 1 : -1));
+        }
+      });
+      updateCard(card, 0);
+    });
+
+    modalClose.addEventListener("click", closeGallery);
+    modalPrev.addEventListener("click", () => setGalleryImage(activeGalleryIndex - 1));
+    modalNext.addEventListener("click", () => setGalleryImage(activeGalleryIndex + 1));
+    modal.querySelector(".gallery-stage").addEventListener("touchstart", (event) => {
+      modal.dataset.touchStartX = event.touches[0].clientX;
+    }, { passive: true });
+    modal.querySelector(".gallery-stage").addEventListener("touchend", (event) => {
+      const distance = Number(modal.dataset.touchStartX || 0) - event.changedTouches[0].clientX;
+      if (Math.abs(distance) > 42) {
+        setGalleryImage(activeGalleryIndex + (distance > 0 ? 1 : -1));
+      }
+    });
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) {
+        closeGallery();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (!modal.classList.contains("is-open")) {
+        return;
+      }
+
+      if (event.key === "Escape") {
+        closeGallery();
+      }
+      if (event.key === "ArrowLeft") {
+        setGalleryImage(activeGalleryIndex - 1);
+      }
+      if (event.key === "ArrowRight") {
+        setGalleryImage(activeGalleryIndex + 1);
+      }
+    });
+  </script>
 </body>
 </html>
